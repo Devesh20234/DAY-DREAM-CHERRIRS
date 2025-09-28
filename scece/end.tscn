@@ -1,0 +1,57 @@
+[gd_scene load_steps=4 format=3 uid="uid://dutc3a58j4ldt"]
+
+[ext_resource type="Script" uid="uid://csn6eymmg4y4s" path="res://scece/end.gd" id="1_a36ba"]
+[ext_resource type="Texture2D" uid="uid://bu4h4yuot2pur" path="res://Green.png" id="2_1jdqa"]
+[ext_resource type="Texture2D" uid="uid://dp8xfw5kb536p" path="res://scece/cooltext492395259374912 (1).png" id="3_aeu31"]
+
+[node name="end" type="Node"]
+script = ExtResource("1_a36ba")
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 2.0
+offset_top = -12.0
+offset_right = -4.0
+offset_bottom = 412.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_1jdqa")
+stretch_mode = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="TextureRect" type="TextureRect" parent="TextureRect2"]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -550.0
+offset_top = -965.0
+offset_right = 187.0
+offset_bottom = -868.0
+grow_horizontal = 2
+grow_vertical = 0
+scale = Vector2(1.4555321, 3.2781808)
+texture = ExtResource("3_aeu31")
+
+[node name="Button 5" type="Button" parent="TextureRect2"]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 2.1653523
+anchor_top = -1.2226287
+anchor_right = 2.1653523
+anchor_bottom = -1.2226287
+offset_left = -2034.4939
+offset_top = 1768.658
+offset_right = -1776.4939
+offset_bottom = 1880.658
+theme_override_font_sizes/font_size = 30
+text = "Click here"
+metadata/_edit_use_anchors_ = true
+
+[connection signal="pressed" from="TextureRect2/Button 5" to="." method="_on_button_5_pressed"]

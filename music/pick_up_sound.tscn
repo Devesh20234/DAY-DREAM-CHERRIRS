@@ -1,0 +1,3 @@
+[gd_scene format=3 uid="uid://dblcetsuak7xt"]
+
+[node name="pick up sound" type="AudioStreamPlayer2D"]
